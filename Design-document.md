@@ -28,7 +28,7 @@ The database will be a SQL Server database, which will store data for users, [[n
 
 ### Data storage
 
-The SQL Server database will store data for users, [[node]]templates, and company styles. The database will support multiple companies in a single instance, with data separated by company. Entity Framework will be used as the ORM to interact with the database.
+The SQL Server database will store data for users, [[node]] templates, and company styles. The database will support multiple companies in a single instance, with data separated by company. Entity Framework will be used as the ORM to interact with the database.
 
 ### User authentication and authorization
 
