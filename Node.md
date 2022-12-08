@@ -1,4 +1,4 @@
-Node definition:
+# Node definition
 
 - Administrators will use the admin dashboard to create and manage nodes.
 - This will involve specifying the inputs, outputs, and internal functions of the node using JavaScript code.
@@ -9,7 +9,7 @@ Node definition:
 - The node graph will be executed by the backend, with the output data being routed through the nodes according to the links between them.
 
 
-Node rendering:
+# Node rendering
 
 - The code inside the node will have access to a rendering library that provides methods for displaying HTML within the node.
 - This will allow the node to display rich, interactive content within the node editor interface, such as charts, tables, or other visualizations.
